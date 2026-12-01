@@ -20,6 +20,7 @@ a{color:#4B34D6;text-decoration:none}a:hover{color:#2A1A99}
 input:focus,textarea:focus,select:focus{outline:2px solid #6A4BFF;outline-offset:1px}
 .mb{display:none!important}@media (max-width:900px){.nvl{display:none!important}.mb{display:flex!important}.hs{display:none!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
 /* standalone extras */
 #work-tabs button[aria-selected="true"]{background:var(--accent);color:#fff;box-shadow:0 8px 18px -8px rgba(106,75,255,.7)}
 #work-tabs button[aria-selected="false"]{background:transparent;color:#3A3C5C}
